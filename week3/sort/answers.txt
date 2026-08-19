@@ -1,0 +1,11 @@
+sort1 uses: Bubble Sort
+
+How do you know?: 顺序的时候很快，是 O(n) ，但是别的情况都退化成 O(n^2)
+
+sort2 uses: Merge Sort
+
+How do you know?: 都很快，O(nlogn)
+
+sort3 uses: Selection Sort
+
+How do you know?: 无论如何都是 O(n^2)
