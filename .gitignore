@@ -1,0 +1,18 @@
+# macOS metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+
+# C build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.so
+*.dylib
+*.dSYM/
+a.out
